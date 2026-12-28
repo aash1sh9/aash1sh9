@@ -16,6 +16,17 @@
 
   **My philosophy:** _Experiment > Perfection._
 
+## 🚀 Current Focus
+- Building AI agents and intelligent automation workflows
+- Exploring multi-agent architectures and RAG applications
+- Developing full-stack projects for real-world use
+- Growing student communities through hackathons and collaborative learning
+
+## 🧩 Featured Projects
+- [**AI Attendance Monitoring System**](https://github.com/aash1sh9/ai-attendance-monitoring-system) - AI-powered attendance monitoring and low-attendance workflow automation using n8n and OpenAI.
+- [**n8n AI Agents**](https://github.com/aash1sh9/n8n-ai-agents) - Experiments and workflows for practical AI agents and automation.
+- [**Personal Portfolio**](https://github.com/aash1sh9/aaashish.portfolio-) - My developer portfolio and a showcase of projects, experiments and work.
+
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aash1sh9"><img src="https://www.gitskins.com/api/section/stats?username=aash1sh9&theme=github-dark&mode=dark" alt="aash1sh9's GitHub Stats" width="49%" /></a>
