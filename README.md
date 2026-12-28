@@ -3,7 +3,18 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 Hi, I'm Ash.
+- 💡 **Aashish Raj**  
+  **Student. Builder. Experimenter. Community Enthusiast.**
+
+  I explore the intersection of AI, software and automation.
+
+  I build practical projects, experiment with emerging technologies, participate in hackathons and collaborate with people who enjoy turning ideas into reality.
+
+  I’m interested in AI agents, multi-agent systems, developer tools and the possibilities of making software more intelligent and useful.
+
+  Beyond code, I enjoy building communities, bringing people together and creating opportunities for students to learn by building.
+
+  **My philosophy:** _Experiment > Perfection._
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
